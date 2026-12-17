@@ -1,0 +1,14 @@
+.DS_Store
+**/.DS_Store
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.docx
+*.pptx
+fonts/local_only/
+data/raw/
+output/figures_bundle.zip

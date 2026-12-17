@@ -1,0 +1,8 @@
+year,Baseline (premium > $0),"FRED only, before the 2.4.4 substitution",Premium of at least $0.25,Premium of at least $1.00,VZ rate where FRED differs
+1990,17,10,16,1,17
+2000,11,11,10,2,11
+2005,14,14,14,12,14
+2010,15,15,10,2,15
+2015,30,30,27,13,30
+2020,30,30,30,30,30
+2026,31,31,31,31,31

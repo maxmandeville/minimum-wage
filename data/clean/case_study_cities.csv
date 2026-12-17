@@ -1,0 +1,4 @@
+locality,state,local_rate,state_floor,premium_over_state,premium_pct,premium_over_federal,local_rate_to_state_median_2025,first_above_state,state_caught_up_year,lag_years,rate_is_stale,state_preempts_now
+Chicago,IL,16.6,15.0,1.6,0.107,9.35,0.649,2016-07-01,2020.0,4.0,False,False
+Denver,CO,19.29,15.16,4.13,0.272,12.04,0.654,2020-01-01,2023.0,3.0,False,False
+Seattle,WA,21.3,17.13,4.17,0.243,14.05,0.686,2015-04-01,2017.0,2.0,False,False

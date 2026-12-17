@@ -1,0 +1,52 @@
+state,first_year_above,sustained_since,years_above,at_floor_now,region,adoption_year,status
+AK,1990.0,1990.0,37,False,West,,Before 1990
+AL,,,0,True,South,,Never in window
+AR,2007.0,2015.0,14,False,South,2007.0,Adopted in window
+AZ,2007.0,2011.0,19,False,West,2007.0,Adopted in window
+CA,1990.0,1999.0,30,False,West,,Before 1990
+CO,2007.0,2011.0,19,False,West,2007.0,Adopted in window
+CT,1990.0,1990.0,37,False,Northeast,,Before 1990
+DC,1990.0,1990.0,37,False,South,,Before 1990
+DE,1997.0,2014.0,24,False,South,1997.0,Adopted in window
+FL,2006.0,2012.0,19,False,South,2006.0,Adopted in window
+GA,,,0,True,South,,Never in window
+HI,1990.0,2015.0,31,False,West,,Before 1990
+IA,1990.0,,9,True,Midwest,,Before 1990
+ID,,,0,True,West,,Never in window
+IL,2004.0,2004.0,23,False,Midwest,2004.0,Adopted in window
+IN,,,0,True,Midwest,,Never in window
+KS,,,0,True,Midwest,,Never in window
+KY,,,0,True,South,,Never in window
+LA,,,0,True,South,,Never in window
+MA,1990.0,1996.0,32,False,Northeast,,Before 1990
+MD,2007.0,2015.0,14,False,South,2007.0,Adopted in window
+ME,1990.0,2002.0,27,False,Northeast,,Before 1990
+MI,2007.0,2007.0,20,False,Midwest,2007.0,Adopted in window
+MN,1990.0,2014.0,18,False,Midwest,,Before 1990
+MO,2007.0,2013.0,17,False,Midwest,2007.0,Adopted in window
+MS,,,0,True,South,,Never in window
+MT,2007.0,2011.0,19,False,West,2007.0,Adopted in window
+NC,2007.0,,2,True,South,2007.0,Adopted in window
+ND,1990.0,,1,True,Midwest,,Before 1990
+NE,2015.0,2015.0,12,False,Midwest,2015.0,Adopted in window
+NH,1990.0,,4,True,Northeast,,Before 1990
+NJ,1993.0,2014.0,22,False,Northeast,1993.0,Adopted in window
+NM,2008.0,2008.0,19,False,West,2008.0,Adopted in window
+NV,2007.0,2007.0,20,False,West,2007.0,Adopted in window
+NY,2005.0,2014.0,18,False,Northeast,2005.0,Adopted in window
+OH,2007.0,2007.0,20,False,Midwest,2007.0,Adopted in window
+OK,,,0,True,South,,Never in window
+OR,1990.0,1990.0,37,False,West,,Before 1990
+PA,1990.0,,4,True,Northeast,,Before 1990
+RI,1990.0,2000.0,35,False,Northeast,,Before 1990
+SC,,,0,True,South,,Never in window
+SD,2015.0,2015.0,12,False,Midwest,2015.0,Adopted in window
+TN,,,0,True,South,,Never in window
+TX,,,0,True,South,,Never in window
+UT,,,0,True,West,,Never in window
+VA,2021.0,2021.0,6,False,South,2021.0,Adopted in window
+VT,1990.0,1998.0,32,False,Northeast,,Before 1990
+WA,1990.0,1999.0,34,False,West,,Before 1990
+WI,1990.0,,4,True,Midwest,,Before 1990
+WV,2007.0,2015.0,15,False,South,2007.0,Adopted in window
+WY,,,0,True,West,,Never in window

@@ -1,0 +1,4 @@
+deflator,base_year,federal_peak_year,federal_peak,federal_latest,latest_share_of_peak,states_above_peak,median_state_real_min,federal_real_change_since_ref,median_state_real_change_since_ref
+"CPI-U, January (baseline)",2026,1968,15.261,7.25,0.475,8,11.85,-0.334,0.059
+"CPI-W, January",2026,1968,14.874,7.25,0.487,18,11.85,-0.331,0.063
+"CPI-U shelter, January",2026,1968,23.018,7.25,0.315,0,11.85,-0.412,-0.065

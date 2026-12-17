@@ -1,0 +1,9 @@
+Design,States raised,Share of jobs in raised states,Jobs raised (OEWS estimate),Share of all jobs raised,Mean raise where raised ($),"Spread, highest to lowest floor ($)",Median bite,Highest bite,Adjusts automatically,Regional differentiation
+Current law ($7.25),0,0.0,0.0,0.0,0.0,10.7,0.477,0.653,No,No
+$7.25 indexed from 2010 ($10.88),22,0.381,3668000.0,0.024,3.4,7.068,0.497,0.653,Yes,No
+Flat $15.00,33,0.585,14610000.0,0.094,5.825,2.95,0.629,0.778,No,No
+Flat $17.00,48,0.91,25620000.0,0.165,5.854,0.95,0.712,0.881,No,No
+Flat $20.00,51,1.0,47925000.0,0.308,8.489,0.0,0.837,1.037,No,No
+Flat $25.00,51,1.0,74219000.0,0.477,13.489,0.0,1.046,1.296,No,No
+50% of state median,28,0.493,5198000.0,0.033,3.514,12.36,0.5,0.653,Yes,State rate varies with local wages
+Tiered $12 (+3.00 / -1.50 by cost level),26,0.492,5803000.0,0.037,3.489,7.45,0.524,0.653,No,By cost level

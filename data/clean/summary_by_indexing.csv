@@ -1,0 +1,4 @@
+indexing_status,states,above_floor,mean_min_wage,mean_premium,mean_bite,mean_hours_to_afford_1br,mean_hours_at_federal,employment_share
+At federal floor,20.0,0.0,7.25,0.0,0.314,149.777,149.777,0.373
+"Higher floor, not indexed",14.0,14.0,13.963,6.713,0.53,101.285,197.061,0.28
+Indexed,17.0,17.0,14.506,7.256,0.512,99.164,199.354,0.347

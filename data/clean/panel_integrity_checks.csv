@@ -1,0 +1,17 @@
+check,pass,hard,detail
+51 jurisdictions in every year,True,True,
+No duplicate state-year keys,True,True,
+Row count = 51 x years,True,True,1887 rows
+Panel rates equal the effective table from 2.3,True,True,
+Effective rate never below federal,True,True,
+States at the floor in the latest year match 2.3,True,True,20 states
+Real values use one base year,True,True,January 2026 dollars
+Tier gap is zero or positive,True,True,
+Locality panel keys are unique,True,True,
+Locality panel has every city-year,True,True,
+Local rate never below the state floor,True,True,
+Median wage present for every state in the bite window,True,False,0 blank
+Renter coverage of FMR at least 90% in every state-year,True,False,0 state-years below
+Employment weight present in every state-year,True,False,0 blank
+Rent present for every state-year,True,False,0 blank
+No indexing or gap status left to verify among indexed state-years,True,False,0 state-years

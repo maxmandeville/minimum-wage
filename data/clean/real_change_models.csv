@@ -1,0 +1,8 @@
+model,term,states,estimate_pct,ci_low_pct,ci_high_pct,p_value,r_squared
+1. All 51: groups vs. at-floor states,indexed,51,87.742,76.167,100.078,0.0,0.874
+1. All 51: groups vs. at-floor states,higher_not_indexed,51,85.73,68.499,104.723,0.0,0.874
+2. Own-floor states: indexed,indexed,31,1.083,-10.016,13.552,0.856,0.001
+"3. + starting level, cost level, median wage",indexed,31,-0.942,-10.481,9.614,0.855,0.476
+4. + region,indexed,31,-1.86,-11.693,9.067,0.727,0.556
+5. Model 3 without states with unverified indexing,indexed,31,-0.942,-10.481,9.614,0.855,0.476
+6. Years indexed since 2010 (continuous),years_indexed,31,-0.343,-1.055,0.375,0.348,0.494

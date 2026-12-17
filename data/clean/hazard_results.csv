@@ -1,0 +1,5 @@
+model,odds_ratio_per_25pp,ci_low,ci_high,p_value,person_years,events
+A. Neighbor share only,1.038,0.7239,1.4885,0.8393,845,20
+B. + federal erosion,0.7897,0.4718,1.3216,0.3688,845,20
+C. + region,0.6213,0.3491,1.1058,0.1056,845,20
+D. + 2007 wave year,1.4164,0.8713,2.3026,0.1603,845,20

@@ -1,0 +1,32 @@
+source,item,finding,treatment
+FRED state minimum wage,States with no FRED series,"AL, LA, MS, SC, TN",Federal rate applies; the state's own law (if any above the floor) is not captured. Verify against DOL history.
+FRED state minimum wage,Series ending before the last year,"GA (last 2023), WY (last 2023)",Federal rate applies after the series ends.
+FRED state minimum wage,Series starting after 1990,"AZ (first 2007), FL (first 2006), IA (first 1991), MO (first 1991)",Earlier years use the federal rate; do not read them as 'no state law' without checking.
+FRED state minimum wage,Interior gaps (analysis window),0,Federal rate applies; flagged in law_status.
+FRED state minimum wage,"Possible carry-forward state-years (1989, 1990, 1993, 1995, 1999)",56,Flag only; compare with DOL history before relying on those years.
+FRED state minimum wage,State-years differing from the Vaghul-Zipperer state history,42 of 930 state-years differ (1990-2016),"Before 2000 the VZ rate replaces FRED where they differ (2.4.4); later differences are left as FRED. Lower FRED values in 1989, 1990, 1993, 1995, 1999 point to carried-forward years; higher values in 2014-2016 are mid-year changes counted early."
+Effective rate,Convention,"max(state-law rate, federal); January 1 snapshot; federal $7.25 first shows in 2010 (effective July 24, 2009)",Mid-year changes appear in the next January's value.
+Effective rate,January 1 corrections (2.1.4),"22 state-years (D.C., Oregon, Florida 2021)",FRED lists the July rate for jurisdictions that adjust each July 1; replaced with the rate in force on January 1. New York is the downstate rate.
+Effective rate,States at the federal floor in 2026,20,Computed from FRED; DOL lists 20 in July 2026.
+Local rates,Localities / change rows,43 / 71,"California is the current table only; Seattle, Chicago, and Denver carry history."
+Local rates,Hand-coded 2023-2026 gap rows (1.2.3),23,"If zero, recent comparison-city changes rely on the Vaghul-Zipperer file."
+CPI,Deflator and base,"cpi_u, January 2026 dollars","Real values use the January CPI, matching the January 1 wage snapshot."
+CPI,Unpublished months skipped,0,Trailing months of the current year; annual averages are blank for incomplete years.
+OEWS,Years with no usable state total,"1997, 1998, 1999, 2000",Wage-based measures start in 2001.
+OEWS,Years that failed to load,0,Rerun 1.5.1 after saving the files named in its instructions.
+OEWS,Areas dropped,"GU, Guam, PR, Puerto Rico, VI, Virgin Islands",Territories are outside the 50 states + DC.
+OEWS,Years using mean instead of median,none,Flagged in wage_measure.
+OEWS,Timing,May reference month vs. January 1 minimum,Same-year match; the wage is measured later in the year than the rate.
+BEA RPP,Failed requests,0,Missing state-years stay blank.
+BEA RPP,Housing price component,not available through FRED,Rent comes from HUD FMR instead.
+BEA RPP,Interpretation,Within-year price level vs. the national average (100),Not an inflation index; use for cross-state comparison within a year.
+HUD FMR,Counties with FMR but no renter weight,0,Dropped from that state's weighted average.
+HUD FMR,State-years below 90% renter coverage,0,Check Connecticut first.
+HUD FMR,States with no rolled-up rent,none,Connecticut is matched through HUD's fips2024 (old counties) because the current codes use planning regions; Missouri's 29056 is mapped to Crawford County.
+HUD FMR,Weights,"ACS 2020 5-year renter households, fixed year","Weights do not change over time, so state averages mix price changes only."
+HUD FMR,Year label,HUD fiscal year as published,A fiscal year starts Oct. 1 of the prior calendar year.
+CES employment,Failed requests,0,Missing states have blank weights.
+CES employment,Weight basis,annual_avg,Annual average of monthly NSA counts; partial years use the months available and are flagged.
+Policy tables,Indexing rows still marked verify,none,See the verification log.
+Policy tables,Indexing gaps still marked verify,none,See the verification log.
+Policy tables,Preemption,EPI table; no update date on the page,Confirm currency before the memo.

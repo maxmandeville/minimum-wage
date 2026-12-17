@@ -1,0 +1,52 @@
+state,real_ref,real_now,indexed_now,at_floor_now,preempts_local_now,tiered_now,change,status
+AK,11.6329,14.0,True,False,False,False,0.2035,Indexed
+AL,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+AR,10.8824,11.0,False,False,True,False,0.0108,"Higher floor, not indexed"
+AZ,10.8824,15.15,True,False,False,False,0.3922,Indexed
+CA,12.0082,16.9,True,False,False,False,0.4074,Indexed
+CO,10.8824,15.16,True,False,False,False,0.3931,Indexed
+CT,12.3834,16.94,True,False,False,False,0.368,Indexed
+DC,12.3834,17.95,True,False,False,False,0.4495,Indexed
+DE,10.8824,15.0,False,False,False,False,0.3784,"Higher floor, not indexed"
+FL,10.8824,14.0,False,False,True,False,0.2865,"Higher floor, not indexed"
+GA,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+HI,10.8824,16.0,False,False,False,False,0.4703,"Higher floor, not indexed"
+IA,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+ID,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+IL,12.0082,15.0,False,False,False,False,0.2491,"Higher floor, not indexed"
+IN,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+KS,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+KY,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+LA,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+MA,12.0082,15.0,False,False,False,False,0.2491,"Higher floor, not indexed"
+MD,10.8824,15.0,False,False,False,False,0.3784,"Higher floor, not indexed"
+ME,11.2577,15.1,True,False,False,False,0.3413,Indexed
+MI,11.1076,13.73,False,False,True,False,0.2361,"Higher floor, not indexed"
+MN,10.8824,11.41,True,False,False,False,0.0485,Indexed
+MO,10.8824,15.0,True,False,True,False,0.3784,Indexed
+MS,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+MT,10.8824,10.853,True,False,False,False,-0.0027,Indexed
+NC,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+ND,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+NE,10.8824,15.0,False,False,False,False,0.3784,"Higher floor, not indexed"
+NH,10.8824,7.25,False,True,False,False,-0.3338,At federal floor
+NJ,10.8824,15.92,True,False,False,False,0.4629,Indexed
+NM,11.2577,12.0,False,False,False,False,0.0659,"Higher floor, not indexed"
+NV,11.3327,12.0,False,False,False,False,0.0589,"Higher floor, not indexed"
+NY,10.8824,17.0,False,False,False,True,0.5622,"Higher floor, not indexed"
+OH,10.9575,11.0,True,False,True,False,0.0039,Indexed
+OK,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+OR,12.6086,15.05,True,False,True,True,0.1936,Indexed
+PA,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+RI,11.1076,16.0,False,False,True,False,0.4405,"Higher floor, not indexed"
+SC,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+SD,10.8824,11.85,True,False,False,False,0.0889,Indexed
+TN,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+TX,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+UT,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+VA,10.8824,12.77,True,False,False,False,0.1735,Indexed
+VT,12.0982,14.42,True,False,False,False,0.1919,Indexed
+WA,12.8337,17.13,True,False,False,False,0.3348,Indexed
+WI,10.8824,7.25,False,True,True,False,-0.3338,At federal floor
+WV,10.8824,8.75,False,False,False,False,-0.196,"Higher floor, not indexed"
+WY,10.8824,7.25,False,True,False,False,-0.3338,At federal floor
